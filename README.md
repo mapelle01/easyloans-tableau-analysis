@@ -1,8 +1,18 @@
-## 📂 Repository Structure
+# 📊 EasyLoans Tableau Analysis
 
-- `dashboard/` → Tableau Packaged Workbook (.twbx)
-- `documentation/` → Project report and supporting documentation
+Business analysis and dashboard project developed with Tableau as part of the Master's in Data Science, Big Data & Business Analytics.
 
-## 📄 Documentation
+## 📌 Project Overview
 
-A PDF report describing the project and the Tableau Public dashboard is included in the `documentation/` folder.
+This project explores EasyLoans data through an interactive Tableau dashboard, providing insights into key business metrics and supporting data-driven decision making.
+
+## 🛠 Technologies
+
+- Tableau
+- Data Visualization
+- Business Analytics
+
+## 📄 Repository Contents
+
+- Tableau Packaged Workbook (.twbx)
+- Supporting PDF documentation
